@@ -4,6 +4,8 @@ R is an object-based full-feature functional programming language intended for s
 
 For more information: see the R project website [here](https://www.r-project.org/about.html){:target="_blank"}
 
+<a href="https://www.r-project.org/about.html" target="_blank">New Tab</a>
+
 # What is RStudio?
 
 Rstudio is a friendlier, more intuitive graphic user interface for R.
