@@ -24,8 +24,14 @@ For our cohort, you will nedd to download both of these pieces of software.
       - There will be a series of setup windows, click next to advance
 
 2. Download RStudio at [this link](https://www.rstudio.com/products/rstudio/download/#download).
-   * You want the free desktop version, not the server version or the paid desktop version.
+   * Scroll to the part of the page that says "Installers for Supported Platforms"
+   * Select either the first link for Windows computers or the second link for Mac computers
+   * Open the downloaded file and follow system prompts to install R Studio
 
-1. Install R
-2. Install Rstudio
+3. Open Rstuido. On a Mac, find it by searching in spotlight. On a PC, find it by searching from the start menu.
+
+4. Understanding the Rstudio Environment
+   * In the upper left corner of Rstudio click on the icon with the green plus
+   * Click R script
+   *
  
