@@ -36,4 +36,6 @@ For our cohort, you will nedd to download both of these pieces of software.
    * Your screen should now be roughly divided into four quadrants.
       - **The upper left quadrant** contains all of the files you currently have open. Right now, that should just be an R script. This is where you write a series of commands that you want to run in R. It is essentially a text document of tasks that you want to do.
       - **The lower left quadrant** of your screen is the R console. This is where you actually run commands and where the output of the commands you run is displayed. Try it out by typing `1+10` and then hitting enter.
+      - **The upper right quadrant** has three tabs.
+         - The environment tab stores objects that you have assigned things to by running R code. Again in the console, try this out by typing `a <- 3` and hitting enter. You should see the object "a" pop up in the environment.
  
