@@ -25,14 +25,60 @@ A commit is a way of saving the progress you have made on a piece of code so tha
    * Log in to your email account and confirm your email address.
 2. Next you will need to install git on your computer follow [this link](https://git-scm.com/downloads) and click on the Git install that is appropriate for your computer.
 3. Open the file that it downloads and click next until you reach the "adjusting your PATH environnment."
-   * Select "Use Git from GitBash" as your text editor and click next
+   * IF INSTALLING ON WINDOWS select "Use Git from the Windows Command Prompt" and click next
 4. Continue clicking next to the default options and then click install.
+5. At the end of the installation, tick open git bash (if on windows) and allow it to run. Then close the black command prompt looking window that opens.
 5. Open RStudio
 6. From the "tools" drop-down menu at the top of RStudio select "shell"
-7. Type the following commands into the shell window that opens:
+7. Type the following commands into the shell window that opens and hit enter after you type each one to run it.
 
-``git config --global user.name "Your GitHub Username" 
-git config --global user.email username@mit.edu``
+`git config --global user.name "Your GitHub Username"`
+
+`git config --global user.email username@mit.edu`
  
+Type `git config -l` and make sure your user name and email are set correctly.
+
+If you have issues on a windows computer at this stage, try closing and reopening Rstudio or see [this troubleshooting page](https://github.com/jennybc/happy-git-with-r/issues/67)
+
+8. Go back to the RStudio window and click on project in the upper right hand corner.
+9. Click new project.
+10. Click version control.
+11. Click Git.
+12. In the Code tab of our GitHub repository (this website), click the green clone ore download button and copy the URL
+13. Paste the URL in the "repository URL" field in RStudio
+14. Click the "Browse" button and select the location you want to save your Oeconomica Files
+15. Click "Create Project"
+16. Go to the "tools" drop-down and then click "shell" again
+17. Now you are going to create your own branch of this repository by typing the following code
+
+`git branch [insert your name here]`
+
+18. Switch to working on that branch with the following code
+
+`git checkout [your name]`
+
+Now you are all set to make changes to some code. When you are ready to save, see the next section:
+
+#Saving files in Git
+
+There is a series of three commands you need to run to save your files in Git. First save your files with the little save icon in RStudio. Then, open the RStudio shell and run the following command to prepare files to be saved to Git version control:
+
+`git add .`
+
+Next you are going to create a commit. This is a way of describing what you have done since you last saved and saving those changes so that you can go back to them in the future. Run the following:
+
+`git commit -m "a description of the changes you made"`
+
+Finally, you want to push this code up to GitHub by running
+
+`git push`
+
+Now you are all done saving
+
+#Retrieving files from GitHub
+
+To pull changes that others have made and uploaded to GitHub, simply run the following:
+
+`git pull`
 
 [Useful guide to commands in Git](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
