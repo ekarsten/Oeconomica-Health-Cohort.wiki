@@ -36,6 +36,10 @@ For our cohort, you will nedd to download both of these pieces of software.
    * Your screen should now be roughly divided into four quadrants.
       - **The upper left quadrant** contains all of the files you currently have open. Right now, that should just be an R script. This is where you write a series of commands that you want to run in R. It is essentially a text document of tasks that you want to do.
       - **The lower left quadrant** of your screen is the R console. This is where you actually run commands and where the output of the commands you run is displayed. Try it out by typing `1+10` and then hitting enter.
-      - **The upper right quadrant** has three tabs.
+      - **The upper right quadrant** has two relevant tabs:
          - The environment tab stores objects that you have named and stored by running R code. These objects include data tables, functions, variables, and more. In the console, try this out by typing `a <- c("Apples", "Oranges", "Peaches")` and hitting enter. This assigns to the letter a, a vector (ordered list of values) containing three text entries which are each pieces of fruit. You should see the object "a" pop up in the environment.
+         - The History tab is a list of all of the commands that you have run in your R console. The bottom command is the most recent. Unlike the console, this only shows the commands that you have run and not their output.
+      - **The lower right quadrant** has two relevant tabs as well
+         - The files tab is a way of browsing files that you want to open in Rstudio. These will often be R scripts.
+         - The Help tab is a way to find out more about commands in R. Let's learn more about the + command. Type `?sum` into the the R console to pull up the help page for the sum command in the help tab.
  
