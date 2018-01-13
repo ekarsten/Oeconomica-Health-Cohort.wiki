@@ -13,7 +13,7 @@ For more information: see the RStudio website [here](https://www.rstudio.com/abo
 # Tasks to do
 For our cohort, you will nedd to download both of these pieces of software.
 
-R can be downloaded at [this link](https://cran.cnr.berkeley.edu/)
+1. Download R: Click on [this link](https://cran.cnr.berkeley.edu/) and then select the version of R appropriate to your operating system from the set of three links at the top of the page.
 
 RStudio can be downloaded at [this link](https://www.rstudio.com/products/rstudio/download/#download). You want the free desktop version, not the server version or the paid desktop version.
 
