@@ -22,5 +22,14 @@ A commit is a way of saving the progress you have made on a piece of code so tha
 # To do: install git and get setup on GitHub
 
 1. The first thing you are going to want to do is [click this link](https://github.com/join) and follow the simple instructions to create a GitHub account.
-   * You will need to confirm your email address
-2. Next you will need to install git on your computer[install Git](https://git-scm.com/downloads)
+   * Log in to your email account and confirm your email address.
+2. Next you will need to install git on your computer follow [this link](https://git-scm.com/downloads) and click on the Git install that is appropriate for your computer.
+3. Open the file that it downloads and click next until you reach the "choosing a text editor tab."
+   * Select "Vim" as your text editor and click next
+4. Continue clicking next to the default options and then click install.
+5. Open RStudio
+6. From the "tools" drop-down menu at the top of RStudio select "shell"
+7. Type the following commands into the shell window that opens:
+`git config --global user.name "Your Name"
+git config --global user.email username@mit.edu`
+ 
