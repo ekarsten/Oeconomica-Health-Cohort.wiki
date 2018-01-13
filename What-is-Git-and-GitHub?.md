@@ -30,6 +30,6 @@ A commit is a way of saving the progress you have made on a piece of code so tha
 5. Open RStudio
 6. From the "tools" drop-down menu at the top of RStudio select "shell"
 7. Type the following commands into the shell window that opens:
-`git config --global user.name "Your Name"
-git config --global user.email username@mit.edu`
+``git config --global user.name "Your Name"
+git config --global user.email username@mit.edu``
  
