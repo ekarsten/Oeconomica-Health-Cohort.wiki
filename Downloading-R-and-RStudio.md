@@ -14,11 +14,17 @@ For more information: see the RStudio website [here](https://www.rstudio.com/abo
 For our cohort, you will nedd to download both of these pieces of software.
 
 1. Download R: Click on [this link](https://cran.cnr.berkeley.edu/)
-   - Select the version of R appropriate to your operating system from the set of three links at the top of the page
-   - Select the link that says "base"
-   - Select the link at the top that says Download R [version number] for [operating system}
+   * Select the version of R appropriate to your operating system from the set of three links at the top of the page
+   * PC USERS
+      - Select the link that says "base"
+      - Select the link at the top that says Download R [version number] for Windows
+   * MAC Users
+      - Select the top link in the column of links that end with ".pkg"
+   * Open the downloaded file and follow system prompts to install R
+      - There will be a series of setup windows, click next to advance
 
-RStudio can be downloaded at [this link](https://www.rstudio.com/products/rstudio/download/#download). You want the free desktop version, not the server version or the paid desktop version.
+2. Download RStudio at [this link](https://www.rstudio.com/products/rstudio/download/#download).
+   * You want the free desktop version, not the server version or the paid desktop version.
 
 1. Install R
 2. Install Rstudio
