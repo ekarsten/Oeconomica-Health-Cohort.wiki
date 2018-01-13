@@ -16,4 +16,7 @@ For our cohort, you will nedd to download both of these pieces of software.
 R can be downloaded at [this link](https://cran.cnr.berkeley.edu/)
 
 RStudio can be downloaded at [this link](https://www.rstudio.com/products/rstudio/download/#download). You want the free desktop version, not the server version or the paid desktop version.
+
+1. Install R
+2. Install Rstudio
  
