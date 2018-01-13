@@ -33,5 +33,8 @@ For our cohort, you will nedd to download both of these pieces of software.
 4. Understanding the Rstudio Environment
    * In the upper left corner of Rstudio click on the icon with the green plus
    * Click R script
-   *
+   * Your screen should now be roughly divided into four quadrants.
+      - The upper left quadrant
+           contains all of the files you currently have open. Right now, that should just be an R script. This is where you write a series of commands that you want to run in R. It is essentially a text document of tasks that you want to do.
+      - The lower left quadrant of your screen is the R console. This is where you actually run commands.
  
