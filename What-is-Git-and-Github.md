@@ -25,5 +25,5 @@ A commit is a way of saving the progress you have made on a piece of code so tha
 # To do: install git and get setup on GitHub
 
 1. The first thing you are going to want to do is [click this link](https://github.com/join) and follow the simple instructions to create a GitHub account.
- * You will need to confirm your email address
+   * You will need to confirm your email address
 2. Next you will need to install git on your computer[install Git](https://git-scm.com/downloads)
