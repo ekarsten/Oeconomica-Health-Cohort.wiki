@@ -9,7 +9,7 @@ GitHub is the website you are on right now. It is an online repository for stori
 # Navigating Github
 
 There are only a few parts of GitHub that you really are going to need to use.
-* The tab you are currently in is the Wiki tab where I have made a little encyclopedia of information that is useful to our project.
+* The tab you are currently in is the **Wiki tab** where I have made a little encyclopedia of information that is useful to our project.
 * The Issues tab is a place where we create tasks called "issues" that we want to complete. For example, an issue might be called "write code to clean data" and then below the issue would be a conversation between project collaborators about how they are addressing that issue.
 * The code tab is where all the files we upload to GitHub live and can be viewed
 * The pull requests tab is where requests to merge branches of code go. More on this later.
