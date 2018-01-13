@@ -15,11 +15,11 @@ For our cohort, you will nedd to download both of these pieces of software.
 
 1. Download R: Click on [this link](https://cran.cnr.berkeley.edu/)
    * Select the version of R appropriate to your operating system from the set of three links at the top of the page
-   * PC USERS
-      - Select the link that says "base"
-      - Select the link at the top that says Download R [version number] for Windows
-   * MAC Users
-      - Select the top link in the column of links that end with ".pkg"
+      * PC USERS
+         - Select the link that says "base"
+         - Select the link at the top that says Download R [version number] for Windows
+      * MAC Users
+         - Select the top link in the column of links that end with ".pkg"
    * Open the downloaded file and follow system prompts to install R
       - There will be a series of setup windows, click next to advance
 
