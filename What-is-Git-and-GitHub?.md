@@ -32,10 +32,16 @@ A commit is a way of saving the progress you have made on a piece of code so tha
 6. From the "tools" drop-down menu at the top of RStudio select "shell"
 7. Type the following commands into the shell window that opens and hit enter after you type each one to run it.
 
-`git config --global user.name "Your GitHub Username"`
+`git config --global user.name [Your GitHub Username]`
 
-`git config --global user.email username@mit.edu`
- 
+`git config --global user.email [The email associated with your github account]`
+
+For example, I would run
+
+`git config --global user.name erickarsten`
+
+`git config --global user.email ekarsten@uchicago.edu`
+
 Type `git config -l` and make sure your user name and email are set correctly.
 
 If you have issues on a windows computer at this stage, try closing and reopening Rstudio or see [this troubleshooting page](https://github.com/jennybc/happy-git-with-r/issues/67)
@@ -51,11 +57,19 @@ If you have issues on a windows computer at this stage, try closing and reopenin
 16. Go to the "tools" drop-down and then click "shell" again
 17. Now you are going to create your own branch of this repository by typing the following code
 
-`git branch [insert your name here]`
+`git branch [your name]`
+
+While you can name a branch anything you want, in our organizational structure, it makes the most sense to make sure your branch has your name in it so that each person know's whose code is whose. For example, my branch might be
+
+`git branch eric_loves_R`
 
 18. Switch to working on that branch with the following code
 
-`git checkout [your name]`
+`git checkout [the name of your branch]`
+
+For my example branch, I would use
+
+`git checkout eric_loves_R`
 
 Now you are all set to make changes to some code. When you are ready to save, see the next section:
 
