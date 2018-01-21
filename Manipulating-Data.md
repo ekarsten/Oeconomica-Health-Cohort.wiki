@@ -24,4 +24,4 @@ To run code, simply highlight it with your cursor and click command and enter or
 
 # Step 3
 
-There are basically three goals for today: the first is to learn how to select subsets of the data, the second is to learn how to recode variables, the third is to learn how to compute some summary statistics in simple ways and then in more complex ways
+There are basically two goals for today: the first is to learn how to select subsets of the data, the second is to learn how to recode variables
