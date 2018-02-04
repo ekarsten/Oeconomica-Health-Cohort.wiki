@@ -73,7 +73,7 @@ For my example branch, I would use
 
 Now you are all set to make changes to some code. When you are ready to save, see the next section:
 
-#Saving files in Git
+# Saving files in Git
 
 There is a series of three commands you need to run to save your files in Git. First save your files with the little save icon in RStudio. Then, open the RStudio shell and run the following command to prepare files to be saved to Git version control:
 
@@ -95,4 +95,6 @@ To pull changes that others have made and uploaded to GitHub, simply run the fol
 
 `git pull`
 
+# Useful Information
+[Guide for creating an SSH key so you don't have to type your password every time](https://www.r-bloggers.com/rstudio-pushing-to-github-with-ssh-authentication/)
 [Useful guide to commands in Git](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
