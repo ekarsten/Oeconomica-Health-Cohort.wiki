@@ -97,4 +97,5 @@ To pull changes that others have made and uploaded to GitHub, simply run the fol
 
 # Useful Information
 [Guide for creating an SSH key so you don't have to type your password every time](https://www.r-bloggers.com/rstudio-pushing-to-github-with-ssh-authentication/)
+
 [Useful guide to commands in Git](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
