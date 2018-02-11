@@ -3,6 +3,7 @@
    - [Lesson 2: Getting on Git](https://github.com/EricKarsten/Oeconomica-Health-Cohort/wiki/What-is-Git-and-GitHub%3F)
    - [Lesson 3: Manipulating Data](https://github.com/EricKarsten/Oeconomica-Health-Cohort/wiki/Manipulating-Data)
    - [Lesson 4: Summarizing and Understanding Data](https://github.com/EricKarsten/Oeconomica-Health-Cohort/wiki/Creating-New-Variables-and-Summarizing-Data)
-   - [Lesson 5: Graphically displaying Data]
-   - [Lesson 6: Performing Statistical Analysis]
-   - [Lesson 7: Formatting Pretty Papers]
+   - [Lesson 5: Graphically displaying Data](https://github.com/EricKarsten/Oeconomica-Health-Cohort/wiki/Visualizing-Data-with-ggplot2)
+   - [Lesson 6: Regression Analysis]
+   - [Lesson 7: An R Markdown Tutorial]
+   - [Lesson 8: Coding Challenge]
