@@ -71,6 +71,36 @@ For my example branch, I would use
 
 `git checkout eric_loves_R`
 
+# Avoiding constant git sign-ins
+
+Whenever you push code to git, you will likely be prompted for your GitHub username and password. This can become frustrating and tiresome. To avoid it, you need to create something called an SSH key which allows GitHub to authenticate that your computer is indeed you. To create an SSH key:
+
+1. Open Rstudio and click the tools drop-down, then click "global options"
+
+2. From the bar on the left of the global options window, click Git/SVN
+
+3. To create an SSH key, click "create RSA key"
+
+4. Leave the passphrase fields blank and click create
+
+5. Click close on the next window
+
+6. Now you should be able to click "View Public Key" in the global options window
+
+7. Copy the key from here
+
+8. With the key copied, go to GitHub in your web browser
+
+9. Click on the icon in the upper right corner, and select "settings" from the drop-down menu that appears
+
+10. From the sidebar on the left of the settings page, select the SSH and GPG keys page
+
+11. Click new SSH key
+
+12. Name it whatever you want and paste the key into the field meant for the key
+
+13. Click add key and confirm your identity using your GitHub password when prompted
+
 Now you are all set to make changes to some code. When you are ready to save, see the next section:
 
 # Saving files in Git
