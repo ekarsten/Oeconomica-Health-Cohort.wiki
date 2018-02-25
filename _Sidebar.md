@@ -5,5 +5,5 @@
    - [Lesson 4: Summarizing and Understanding Data](https://github.com/EricKarsten/Oeconomica-Health-Cohort/wiki/Creating-New-Variables-and-Summarizing-Data)
    - [Lesson 5: Graphically displaying Data](https://github.com/EricKarsten/Oeconomica-Health-Cohort/wiki/Visualizing-Data-with-ggplot2)
    - [Lesson 6: Regression Analysis](https://github.com/EricKarsten/Oeconomica-Health-Cohort/wiki/Linear-Models-of-Data)
-   - [Lesson 7: An R Markdown Tutorial]
+   - [Lesson 7: An R Markdown Tutorial](https://github.com/EricKarsten/Oeconomica-Health-Cohort/wiki/Using-R-Markdown)
    - [Lesson 8: Coding Challenge]
