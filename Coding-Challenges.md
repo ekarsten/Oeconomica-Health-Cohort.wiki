@@ -4,7 +4,7 @@ To make this more exciting: elegant solutions to any of these problems are redee
 
 ## A CS Classic
 
-Create a script in R which will create a database that has in one column the numbers 1 through 100 and in the second column "Fizz" if the number is a multiple of 3, and "Buzz" if the number is a multiple of 5. If the number is a multiple of both 3 and 5, then the column should read "FizzBuzz." There are many ways to do this, so try to do it in the most efficient and elegant way possible.
+Create a script in R which will create a database that has in one column the numbers 1 through 100 and in the second column "Fizz" if the number is a multiple of 3, "Buzz" if the number is a multiple of 5. If the number is a multiple of both 3 and 5, then the column should read "FizzBuzz." If the number meets none of the above conditions, simply return the number itself in the second column. There are many ways to do this, so try to do it in the most efficient and elegant way possible.
 
 Also consider how scalability of your solution: is it easy for you to make it work for the numbers 1 through 1,000,000? What about if I wanted to make it display "Fuzz" for multiples of 7 (and the associated compound words for multiples of 7 and 3 as well as of 5 and 7)? You quickly see how your first approach to this problem may not end up being the most elegant.
 
